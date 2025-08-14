@@ -1,0 +1,60 @@
+module.exports = {
+  content: [
+    './index.html',
+    './src/**/*.{js,jsx,ts,tsx}',
+  ],
+  theme: {
+    extend: {
+      colors: {
+        primary: {
+          DEFAULT: '#2563EB',
+          50: '#EFF6FF',
+          100: '#DBEAFE',
+          200: '#BFDBFE',
+          300: '#93C5FD',
+          400: '#60A5FA',
+          500: '#3B82F6',
+          600: '#2563EB',
+          700: '#1D4ED8',
+          800: '#1E40AF',
+          900: '#1E3A8A',
+        },
+        secondary: {
+          DEFAULT: '#EC4899',
+          50: '#fff1f7',
+          100: '#ffe6f2',
+          200: '#ffbfe0',
+          300: '#ff99cc',
+          400: '#ff66b3',
+          500: '#ff3380',
+          600: '#ec4899',
+          700: '#db2777',
+          800: '#be185d',
+          900: '#9d174d',
+        },
+        accent: '#F59E0B',
+        neutral: {
+          100: '#f3f4f6',
+          200: '#e5e7eb',
+          300: '#d1d5db',
+          400: '#9ca3af',
+          500: '#6b7280',
+        },
+      },
+      fontFamily: {
+        sans: ['Inter', 'ui-sans-serif', 'system-ui', '-apple-system', 'Segoe UI', 'Roboto', 'Helvetica Neue', 'Arial'],
+        heading: ['Poppins', 'ui-sans-serif', 'system-ui'],
+      },
+      fontSize: {
+        h1: ['3.75rem', { lineHeight: '1.1', fontWeight: '700' }],
+        h2: ['3rem', { lineHeight: '1.15', fontWeight: '600' }],
+        h3: ['2.25rem', { lineHeight: '1.2', fontWeight: '600' }],
+        h4: ['1.5rem', { lineHeight: '1.25', fontWeight: '600' }],
+        h5: ['1.25rem', { lineHeight: '1.3', fontWeight: '600' }],
+        h6: ['1rem', { lineHeight: '1.4', fontWeight: '600' }],
+        base: ['1rem', { lineHeight: '1.5' }],
+      },
+    },
+  },
+  plugins: [],
+};
